@@ -96,6 +96,14 @@ const developer = {
 
 ## 🚀 Projects
 
+- 🎲 **Dice Chemist** — UI/UX 개발 지원
+
+  주사위 포커에 연금술을 결합한 로그라이크 게임입니다. 주사위를 굴려 원하는 눈을 남기고, 촉매 효과를 연쇄적으로 조합해 12라운드를 돌파한 뒤에도 도전을 이어갈 수 있습니다.
+
+<a href="https://store.steampowered.com/app/5069100/Dice_Chemist/">
+  <img src="https://img.shields.io/badge/Steam-Dice%20Chemist-171A21?style=for-the-badge&amp;logo=steam&amp;logoColor=white" alt="Steam에서 Dice Chemist 보기"/>
+</a>
+
 - 📱 **새숨 (Saesoom)** — 직접 개발한 iOS·Android 앱
 
 <a href="https://apps.apple.com/kr/app/%EC%83%88%EC%88%A8/id6795698143">
